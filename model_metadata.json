@@ -1,0 +1,13 @@
+{
+    "best_model": "ANN",
+    "test_accuracy": 0.8860544217687075,
+    "n_features": 21,
+    "n_classes": 3,
+    "class_names": [
+        "Low",
+        "Medium",
+        "High"
+    ],
+    "target_column": "Schooling",
+    "model_type": "classification"
+}
